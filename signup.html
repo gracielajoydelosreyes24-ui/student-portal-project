@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ebolt-login-wrapper">
+        <div class="glass-card">
+            <div class="card-top-icon">
+                <i class="fa-solid fa-user-plus"></i>
+            </div>
+
+            <h2>Create Account</h2>
+            <p class="subtitle"></p>
+            
+            <div class="input-container">
+                <i class="fa-regular fa-user input-icon"></i>
+                <input type="text" placeholder="Full Name" id="reg-fullname">
+            </div>
+
+            <div class="input-container">
+                <i class="fa-regular fa-envelope input-icon"></i>
+                <input type="email" placeholder="Email Address" id="reg-email">
+            </div>
+
+            <div class="input-container">
+                <i class="fa-solid fa-at input-icon"></i>
+                <input type="text" placeholder="Username" id="reg-username">
+            </div>
+
+            <div class="input-container">
+                <i class="fa-solid fa-phone input-icon"></i>
+                <input type="text" placeholder="Mobile Number" id="reg-mobile" maxlength="11">
+            </div>
+
+            <div class="input-container password-group">
+                <i class="fa-solid fa-lock input-icon"></i>
+                <input type="password" placeholder="Password" id="reg-password">
+                <i class="fa-regular fa-eye-slash toggle-password"></i>
+            </div>
+
+            <button id="register-btn">Create Account</button>
+
+            <div class="signup-footer">
+                <p>Already have an account? <a href="index.html">Sign in</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
